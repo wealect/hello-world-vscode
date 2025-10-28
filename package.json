@@ -1,0 +1,25 @@
+{
+  "name": "hello-world-vscode",
+  "displayName": "Hello World VSCode",
+  "description": "плагин, выводящий сообщение 'Привет, мир!'",
+  "version": "1.0.0",
+  "publisher": "yuriy",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "activationEvents": [
+    "onCommand:hello-world-vscode.sayHello"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "hello-world-vscode.sayHello",
+        "title": "Сказать Привет!"
+      }
+    ]
+  },
+  "categories": [
+    "Other"
+  ]
+}
